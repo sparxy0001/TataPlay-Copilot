@@ -390,3 +390,5 @@ No missing values were imputed in Part A; imputation is deferred to the Part B `
 3. **Deterministic offline mock LLM**: Part D relies on `mock_llm.py` rather than a hosted LLM, so prompt robustness against adversarial wording, subtle sarcasm, or unstructured multi-paragraph tickets has not been tested against a live model (`LLM_MODE=live` should be benchmarked on a labelled holdout set).
 4. **Test-set-based priority list**: `outputs/retention_priority.csv` ranks held-out test subscribers whose actual April 2026 churn outcome is already known, making it an illustration of expected-revenue prioritisation rather than a live prospective campaign evaluation.
 5. **Thin RAG rejection-threshold margin**: Only a `0.0303` cosine-similarity gap separates the lowest answerable query (`0.3340`) from the highest unanswerable query (`0.3037`); expanding the policy corpus, adding a cross-encoder reranker, or prompting explicit abstention verification would improve out-of-scope safety.
+#   T a t a P l a y - C o p i l o t  
+ 
